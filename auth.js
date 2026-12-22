@@ -22,4 +22,4 @@ function authenticateUser(email, password) {
   return { status: 401, error: "Unauthorized" };
 }
 
-module.exports = { authenticateUser, validateEmail };
+module.exports = { authenticateUser, validateEmail };// Cap nhat chu thich bo sung
